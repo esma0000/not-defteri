@@ -1,0 +1,12 @@
+C:\Users\esman\Desktop\ntp\NotDefteri0\NotDefteri0\obj\Debug\NotDefteri0.csproj.AssemblyReference.cache
+C:\Users\esman\Desktop\ntp\NotDefteri0\NotDefteri0\obj\Debug\NotDefteri0.Properties.Resources.resources
+C:\Users\esman\Desktop\ntp\NotDefteri0\NotDefteri0\obj\Debug\NotDefteri0.csproj.GenerateResource.cache
+C:\Users\esman\Desktop\ntp\NotDefteri0\NotDefteri0\obj\Debug\NotDefteri0.csproj.CoreCompileInputs.cache
+C:\Users\esman\Desktop\ntp\NotDefteri0\NotDefteri0\obj\Debug\NotDefteri0.Form1.resources
+C:\Users\esman\Desktop\ntp\NotDefteri0\NotDefteri0\bin\Debug\NotDefteri0.exe.config
+C:\Users\esman\Desktop\ntp\NotDefteri0\NotDefteri0\bin\Debug\NotDefteri0.exe
+C:\Users\esman\Desktop\ntp\NotDefteri0\NotDefteri0\bin\Debug\NotDefteri0.pdb
+C:\Users\esman\Desktop\ntp\NotDefteri0\NotDefteri0\obj\Debug\NotDefteri0.exe
+C:\Users\esman\Desktop\ntp\NotDefteri0\NotDefteri0\obj\Debug\NotDefteri0.pdb
+C:\Users\esman\Desktop\ntp\NotDefteri0\NotDefteri0\obj\Debug\NotDefteri0.exe.config
+C:\Users\esman\Desktop\ntp\NotDefteri0\NotDefteri0\obj\Debug\NotDefteri.Form1.resources
